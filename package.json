@@ -1,1 +1,1 @@
-{"name":"tk-rail","private":true,"scripts":{"start":"node start.js"},"version":"1.0.0"}
+{"name":"tk-rail","private":true,"scripts":{"build":"node -e \"const fs=require('fs');fs.mkdirSync('build',{recursive:true});fs.writeFileSync('build/index.html','ok');console.log('build ok')\"","install":"node -e \"console.log('no dependencies')\"","start":"node start.js"},"version":"1.0.0"}
